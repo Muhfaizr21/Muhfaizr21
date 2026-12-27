@@ -1,43 +1,43 @@
-<img src="./assets/hero.svg" width="100%" alt="Muhammad Faiz Ramadhan — Full Stack Engineer"/>
+<img src="./assets/hero.svg" width="100%" alt="Muhammad Faiz Ramadhan — Full Stack &amp; AI Engineer"/>
 
 ## 🎯 About Me
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="52%" valign="top">
 
 ```js
 const faiz = {
-  role: "Computer Science Undergraduate",
-  location: "Indonesia 🇮🇩",
+  role: "Full Stack & AI Engineer",
+  campus: "Politeknik Negeri Indramayu",
+  location: "Cirebon, Indonesia 🇮🇩",
 
   building: [
-    "AI & ML Systems",
-    "Full Stack Projects"
+    "Full Stack Web & SaaS",
+    "AI / ML & Computer Vision Systems"
   ],
 
   learning: [
-    "Distributed Systems",
-    "Advanced MLOps",
-    "Rust",
-    "System Design"
+    "System Design & Architecture",
+    "Production MLOps & Deployment",
+    "High-Performance Go Backends"
   ],
 
   tech: {
-    frontend: ["React", "Next.js", "Tailwind"],
-    backend: ["Node.js", "Express"],
-    ai: ["TensorFlow", "Scikit-learn"],
-    database: ["MongoDB", "MySQL"]
+    frontend: ["React", "Next.js", "TypeScript", "Tailwind"],
+    backend:  ["Go", "Node.js", "Laravel", "FastAPI"],
+    ai:       ["YOLOv8", "Scikit-learn", "TensorFlow", "OpenCV"],
+    database: ["PostgreSQL", "Supabase", "MySQL", "MongoDB"]
   }
 };
 ```
 
-<img src="./assets/quote.svg" width="100%" alt="Khabib Nurmagomedov quote"/>
+<img src="./assets/quote.svg" width="100%" alt="First of all, I wanna say Alhamdulillah. God give me everything... — Khabib Nurmagomedov"/>
 
 </td>
-<td width="50%" align="center" valign="middle">
+<td width="48%" align="center" valign="middle">
 
-<img src="https://raw.githubusercontent.com/SP-XD/SP-XD/main/images/dev-working_rounded.gif" width="100%" alt="Developer workstation"/>
+<img src="./assets/coding-room.jpg" width="100%" alt="Dark lo-fi developer coding setup"/>
 
 </td>
 </tr>
@@ -47,44 +47,100 @@ const faiz = {
 
 <p align="center">
   <a href="https://www.linkedin.com/in/muhammad-faiz-ramadhan-215a3625b/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.instagram.com/muhfaiizr/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <a href="https://github.com/Muhfaizr21"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://faizramadhan.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://curly-handbook-436240.framer.app/"><img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=framer&logoColor=white" alt="Portfolio"/></a>
   <a href="mailto:faizramadhan021104@gmail.com"><img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 </p>
 
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="./assets/3d/tech.svg" width="100%" alt="Tech stack"/>
+  <img src="./assets/tech-icons.svg" width="100%" alt="Tech stack icons"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"/> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/> <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=111111" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/YOLOv8-FF6F00?style=flat-square&logo=ultralytics&logoColor=white" alt="YOLOv8"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Midtrans-002855?style=flat-square" alt="Midtrans"/>
+  <img src="https://img.shields.io/badge/Framer-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer"/>
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma"/>
+  <img src="https://img.shields.io/badge/Vercel-1a1b27?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
+  <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Compose"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111" alt="Linux"/>
+  <img src="https://img.shields.io/badge/REST_API-7C3AED?style=flat-square&logo=fastapi&logoColor=white" alt="REST API"/>
+</p>
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" align="center">
+  <a href="https://github.com/Muhfaizr21/KawanGizi">
+    <img src="./assets/projects/KawanGizi.svg" width="100%" alt="KawanGizi"/>
+  </a>
+</td>
+<td width="50%" align="center">
+  <a href="https://github.com/Muhfaizr21/klikin">
+    <img src="./assets/projects/klikin.svg" width="100%" alt="klikin"/>
+  </a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+  <a href="https://github.com/Muhfaizr21/kamarin">
+    <img src="./assets/projects/kamarin.svg" width="100%" alt="kamarin"/>
+  </a>
+</td>
+<td width="50%" align="center">
+  <a href="https://github.com/Muhfaizr21/Klasifikasi-sentimen-ulasan-produk">
+    <img src="./assets/projects/Klasifikasi-sentimen-ulasan-produk.svg" width="100%" alt="Klasifikasi-sentimen-ulasan-produk"/>
+  </a>
+</td>
+</tr>
+</table>
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Profile details"/>
+</p>
+
+<table>
+<tr>
+<td width="50%" align="center">
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="100%" alt="Top languages by repo"/>
+</td>
+<td width="50%" align="center">
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="100%" alt="Commits by hour (UTC +7)"/>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="100%" alt="GitHub stats"/>
+</td>
+<td width="50%" align="center">
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="100%" alt="Top languages by commit"/>
+</td>
+</tr>
+</table>
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="./assets/trophies.svg" width="100%" alt="GitHub Trophies"/>
 </p>
 
 ## 🧭 Currently Learning
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Distributed_Systems-DDIA-7C3AED?style=for-the-badge" alt="Distributed Systems"/>
-  <img src="https://img.shields.io/badge/MLOps-Kubeflow_%26_Ray-7C3AED?style=for-the-badge" alt="MLOps"/>
-  <img src="https://img.shields.io/badge/Rust-High--performance_tooling-7C3AED?style=for-the-badge" alt="Rust"/>
-  <img src="https://img.shields.io/badge/System_Design-In_progress-7C3AED?style=for-the-badge" alt="System Design"/>
-</p>
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="180" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details"/>
-</p>
-
-<p align="center">
-  <img height="180" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top languages by repo"/>
-  <img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages by commit"/>
-</p>
-
-<p align="center">
-  <img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Stats"/>
-  <img height="180" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Commits by hour"/>
+  <img src="https://img.shields.io/badge/System_Design-Architecture_Patterns-7C3AED?style=for-the-badge" alt="System Design"/>
+  <img src="https://img.shields.io/badge/Production_MLOps-Deployment_%26_CI%2FCD-7C3AED?style=for-the-badge" alt="Production MLOps"/>
+  <img src="https://img.shields.io/badge/Go_Backend-High--Performance_APIs-7C3AED?style=for-the-badge" alt="Go Backend"/>
+  <img src="https://img.shields.io/badge/Computer_Vision-YOLOv8_%26_OpenCV-7C3AED?style=for-the-badge" alt="Computer Vision"/>
 </p>
 
 ## 🧊 3D Contribution Graph
@@ -98,12 +154,8 @@ const faiz = {
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Muhfaizr21/Muhfaizr21/output/snake-violet-dark.svg">
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Muhfaizr21/Muhfaizr21/output/snake-violet.svg"/>
+    <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/Muhfaizr21/Muhfaizr21/output/snake-violet.svg"/>
   </picture>
 </p>
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-trophies.vercel.app/?username=Muhfaizr21&theme=tokyonight&column=7" width="100%" alt="GitHub Trophies"/>
-</p>
+<img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by"/>

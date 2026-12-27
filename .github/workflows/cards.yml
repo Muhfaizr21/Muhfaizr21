@@ -19,3 +19,4 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           UTC_OFFSET: 7
           BRANCH_NAME: main
+          THEME: tokyonight

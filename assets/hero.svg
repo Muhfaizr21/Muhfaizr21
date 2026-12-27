@@ -1,25 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-label="Muhammad Faiz Ramadhan — Full Stack Engineer, AI/ML">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1600 400" role="img" aria-label="Muhammad Faiz Ramadhan — Full Stack &amp; AI Engineer">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#0b0b12"/>
-      <stop offset="0.62" stop-color="#0d0b16"/>
-      <stop offset="1" stop-color="#120e1f"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0c14"/>
+      <stop offset="0.55" stop-color="#111220"/>
+      <stop offset="1" stop-color="#1a1630"/>
     </linearGradient>
-    <radialGradient id="horizon" cx="0.5" cy="1" r="0.72">
-      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.55"/>
-      <stop offset="0.45" stop-color="#7C3AED" stop-opacity="0.14"/>
+    <radialGradient id="glow" cx="0.78" cy="0.38" r="0.55">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.42"/>
+      <stop offset="0.55" stop-color="#7C3AED" stop-opacity="0.10"/>
       <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.13"/>
-      <stop offset="1" stop-color="#7C3AED" stop-opacity="0.06"/>
-    </linearGradient>
+    <radialGradient id="horizon" cx="0.32" cy="1" r="0.65">
+      <stop offset="0" stop-color="#38bdae" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#70a5fd" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#7C3AED"/>
-      <stop offset="1" stop-color="#A78BFA"/>
+      <stop offset="0.55" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#38bdae"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22253a" stop-opacity="0.88"/>
+      <stop offset="1" stop-color="#151626" stop-opacity="0.78"/>
     </linearGradient>
     <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#A78BFA"/>
+      <stop offset="0" stop-color="#C4B5FD"/>
       <stop offset="1" stop-color="#7C3AED"/>
     </linearGradient>
     <linearGradient id="cubeLeft" x1="0" y1="0" x2="0" y2="1">
@@ -30,63 +36,76 @@
       <stop offset="0" stop-color="#8B5CF6"/>
       <stop offset="1" stop-color="#4C1D95"/>
     </linearGradient>
+    <clipPath id="cardClip">
+      <rect width="1600" height="400" rx="14"/>
+    </clipPath>
   </defs>
 
-  <rect width="1600" height="420" fill="url(#bg)"/>
-  <rect y="150" width="1600" height="270" fill="url(#horizon)"/>
+  <g clip-path="url(#cardClip)">
+    <rect width="1600" height="400" fill="url(#bg)"/>
+    <rect width="1600" height="400" fill="url(#glow)"/>
+    <rect width="1600" height="400" fill="url(#horizon)"/>
 
-  <!-- perspective floor -->
-  <g stroke="#7C3AED" stroke-opacity="0.22" stroke-width="1">
-    <line x1="-260" y1="420" x2="800" y2="210"/>
-    <line x1="-20" y1="420" x2="800" y2="210"/>
-    <line x1="220" y1="420" x2="800" y2="210"/>
-    <line x1="460" y1="420" x2="800" y2="210"/>
-    <line x1="700" y1="420" x2="800" y2="210"/>
-    <line x1="900" y1="420" x2="800" y2="210"/>
-    <line x1="1140" y1="420" x2="800" y2="210"/>
-    <line x1="1380" y1="420" x2="800" y2="210"/>
-    <line x1="1620" y1="420" x2="800" y2="210"/>
-    <line x1="1860" y1="420" x2="800" y2="210"/>
-    <line x1="0" y1="232" x2="1600" y2="232" stroke-opacity="0.12"/>
-    <line x1="0" y1="252" x2="1600" y2="252" stroke-opacity="0.14"/>
-    <line x1="0" y1="278" x2="1600" y2="278" stroke-opacity="0.16"/>
-    <line x1="0" y1="312" x2="1600" y2="312" stroke-opacity="0.18"/>
-    <line x1="0" y1="356" x2="1600" y2="356" stroke-opacity="0.2"/>
-    <line x1="0" y1="410" x2="1600" y2="410" stroke-opacity="0.22"/>
-  </g>
+    <!-- perspective grid -->
+    <g stroke="#7C3AED" stroke-opacity="0.18" stroke-width="1">
+      <line x1="-240" y1="400" x2="820" y2="205"/>
+      <line x1="20" y1="400" x2="820" y2="205"/>
+      <line x1="280" y1="400" x2="820" y2="205"/>
+      <line x1="540" y1="400" x2="820" y2="205"/>
+      <line x1="800" y1="400" x2="820" y2="205"/>
+      <line x1="1060" y1="400" x2="820" y2="205"/>
+      <line x1="1320" y1="400" x2="820" y2="205"/>
+      <line x1="1580" y1="400" x2="820" y2="205"/>
+      <line x1="1840" y1="400" x2="820" y2="205"/>
+      <line x1="0" y1="228" x2="1600" y2="228" stroke-opacity="0.09"/>
+      <line x1="0" y1="250" x2="1600" y2="250" stroke-opacity="0.11"/>
+      <line x1="0" y1="278" x2="1600" y2="278" stroke-opacity="0.13"/>
+      <line x1="0" y1="314" x2="1600" y2="314" stroke-opacity="0.15"/>
+      <line x1="0" y1="360" x2="1600" y2="360" stroke-opacity="0.17"/>
+    </g>
 
-  <!-- floating glass panels -->
-  <g>
-    <rect x="1090" y="86" width="300" height="176" rx="18" fill="url(#panel)" stroke="#ffffff" stroke-opacity="0.16"/>
-    <rect x="1112" y="110" width="120" height="9" rx="4.5" fill="#A78BFA" fill-opacity="0.85"/>
-    <rect x="1112" y="132" width="232" height="7" rx="3.5" fill="#ffffff" fill-opacity="0.16"/>
-    <rect x="1112" y="150" width="198" height="7" rx="3.5" fill="#ffffff" fill-opacity="0.12"/>
-    <rect x="1112" y="168" width="216" height="7" rx="3.5" fill="#ffffff" fill-opacity="0.12"/>
-    <rect x="1112" y="200" width="92" height="30" rx="15" fill="url(#accent)" fill-opacity="0.9"/>
-  </g>
+    <!-- decorative code window -->
+    <g>
+      <rect x="1080" y="74" width="420" height="224" rx="14" fill="url(#panel)" stroke="#383c5c" stroke-width="1.2"/>
+      <circle cx="1108" cy="100" r="5" fill="#f7768e"/>
+      <circle cx="1126" cy="100" r="5" fill="#e0af68"/>
+      <circle cx="1144" cy="100" r="5" fill="#38bdae"/>
+      <line x1="1080" y1="120" x2="1500" y2="120" stroke="#2c304a" stroke-width="1"/>
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">
+        <text x="1106" y="152"><tspan fill="#bf91f3">const</tspan><tspan fill="#e6edf3"> stack </tspan><tspan fill="#89ddff">=</tspan><tspan fill="#c0caf5"> [</tspan></text>
+        <text x="1126" y="178" fill="#38bdae">"React", "TypeScript", "Tailwind",</text>
+        <text x="1126" y="204" fill="#70a5fd">"Go", "Node.js", "Laravel",</text>
+        <text x="1126" y="230" fill="#A78BFA">"Python", "FastAPI", "YOLOv8"</text>
+        <text x="1106" y="256" fill="#c0caf5">];</text>
+        <text x="1106" y="280"><tspan fill="#6b7280">// ship clean, scalable systems</tspan></text>
+      </g>
+    </g>
 
-  <g opacity="0.9">
-    <rect x="1216" y="286" width="214" height="86" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12"/>
-    <rect x="1236" y="308" width="58" height="8" rx="4" fill="#A78BFA" fill-opacity="0.8"/>
-    <rect x="1236" y="328" width="160" height="6" rx="3" fill="#ffffff" fill-opacity="0.14"/>
-    <rect x="1236" y="344" width="124" height="6" rx="3" fill="#ffffff" fill-opacity="0.1"/>
-  </g>
+    <!-- secondary metric pill -->
+    <g>
+      <rect x="1160" y="314" width="290" height="52" rx="10" fill="#161625" fill-opacity="0.92" stroke="#383c5c" stroke-width="1"/>
+      <circle cx="1186" cy="340" r="5" fill="#38bdae"/>
+      <text x="1204" y="345" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="13" fill="#c0caf5" font-weight="600">80 Public Repos · Polindra</text>
+    </g>
 
-  <!-- isometric cube -->
-  <g transform="translate(1010 250)">
-    <polygon points="0,-46 40,-24 40,24 0,46 -40,24 -40,-24" fill="#7C3AED" fill-opacity="0.12"/>
-    <polygon points="0,-46 40,-24 0,-2 -40,-24" fill="url(#cubeTop)"/>
-    <polygon points="-40,-24 0,-2 0,46 -40,24" fill="url(#cubeLeft)"/>
-    <polygon points="40,-24 0,-2 0,46 40,24" fill="url(#cubeRight)"/>
-    <polygon points="0,-46 40,-24 0,-2 -40,-24" fill="#ffffff" fill-opacity="0.08"/>
-  </g>
+    <!-- isometric cube -->
+    <g transform="translate(1000 228)">
+      <polygon points="0,-42 36,-22 36,22 0,42 -36,22 -36,-22" fill="#7C3AED" fill-opacity="0.16"/>
+      <polygon points="0,-42 36,-22 0,-2 -36,-22" fill="url(#cubeTop)"/>
+      <polygon points="-36,-22 0,-2 0,42 -36,22" fill="url(#cubeLeft)"/>
+      <polygon points="36,-22 0,-2 0,42 36,22" fill="url(#cubeRight)"/>
+    </g>
 
-  <!-- wordmark -->
-  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
-    <text x="88" y="146" fill="#A78BFA" font-size="13" letter-spacing="6" font-weight="600">FULL STACK ENGINEER · AI / ML</text>
-    <text x="88" y="205" fill="#f4f4f5" font-size="52" font-weight="700" letter-spacing="0.5">Muhammad Faiz Ramadhan</text>
-    <text x="88" y="243" fill="#9ca3af" font-size="17" letter-spacing="0.4">Scalable systems, production ML, product-first engineering.</text>
-    <rect x="88" y="268" width="64" height="3" rx="1.5" fill="url(#accent)"/>
-    <text x="88" y="330" fill="#6b7280" font-size="13" letter-spacing="3">JAKARTA, INDONESIA · OPEN TO COLLABORATION</text>
+    <!-- wordmark -->
+    <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+      <text x="76" y="128" fill="#A78BFA" font-size="14" letter-spacing="5" font-weight="700">FULL STACK ENGINEER · AI / ML</text>
+      <text x="76" y="198" fill="#f4f4f5" font-size="56" font-weight="800" letter-spacing="0.4">Muhammad Faiz Ramadhan</text>
+      <text x="76" y="238" fill="#9aa5ce" font-size="18" letter-spacing="0.2">Computer Science Student @ Politeknik Negeri Indramayu</text>
+      <rect x="76" y="264" width="108" height="4" rx="2" fill="url(#accent)"/>
+      <text x="76" y="320" fill="#7c859e" font-size="13" letter-spacing="3" font-weight="600">CIREBON, INDONESIA · OPEN TO COLLABORATION</text>
+    </g>
+
+    <!-- outer hairline -->
+    <rect x="0.75" y="0.75" width="1598.5" height="398.5" rx="14" fill="none" stroke="#2c304a" stroke-width="1.5"/>
   </g>
 </svg>
