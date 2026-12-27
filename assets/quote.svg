@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="150" viewBox="0 0 480 150">
+  <rect width="480" height="150" rx="8" fill="#161625" stroke="#2a2a44"/>
+  <rect x="0" y="0" width="4" height="150" rx="2" fill="#A78BFA"/>
+  <g font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" fill="#2dd4bf">
+    <text x="28" y="48">"First of all, I wanna say Alhamdulillah.</text>
+    <text x="28" y="76">God give me everything..."</text>
+  </g>
+  <text x="452" y="124" text-anchor="end" font-family="Georgia, serif" font-style="italic" font-size="14" fill="#A78BFA">- Khabib Nurmagomedov</text>
+</svg>

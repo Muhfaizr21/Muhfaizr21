@@ -32,7 +32,7 @@ const faiz = {
 };
 ```
 
-<img src="https://quotes-github-readme.vercel.app/api?type=vertical&theme=tokyonight&border=true" width="320" alt="Daily quote"/>
+<img src="./assets/quote.svg" width="100%" alt="Khabib Nurmagomedov quote"/>
 
 </td>
 <td width="50%" align="center" valign="middle">
