@@ -91,9 +91,11 @@ function wrapText(text, maxChars = 56, maxLines = 3) {
 }
 
 function formatCompact(n) {
-  if (n >= 1000) return `${(n / 1000).toFixed(n >= 10000 ? 0 : 2).replace(/\.?0+$/, "")}k`;
+  if (n >= 1000) return `${(Math.round(n / 10) / 100).toFixed(2).replace(/\.?0+$/, "")}k`;
   return String(n);
 }
+
+const plural = (n, singular, plur = `${singular}s`) => `${n} ${n === 1 ? singular : plur}`;
 
 function rankFor(value, thresholds) {
   for (const [min, rank, color, label] of thresholds) {
@@ -279,10 +281,10 @@ async function main() {
       createdAt
       followers { totalCount }
       repositories(ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) { totalCount }
-      pullRequests(first: 1) { totalCount }
       contributionsCollection {
         totalCommitContributions
         restrictedContributionsCount
+        totalRepositoryContributions
         contributionCalendar { totalContributions }
       }
       pinnedItems(first: 6, types: REPOSITORY) {
@@ -320,7 +322,7 @@ async function main() {
   const totalCommits =
     user.contributionsCollection.totalCommitContributions +
     user.contributionsCollection.restrictedContributionsCount;
-  const prsCount = user.pullRequests.totalCount;
+  const yearlyRepos = user.contributionsCollection.totalRepositoryContributions;
   const followersCount = user.followers.totalCount;
   const years = Math.max(
     1,
@@ -330,7 +332,7 @@ async function main() {
   const trophyDefs = [
     {
       title: "Repositories",
-      value: `${reposCount} repos`,
+      value: plural(reposCount, "repo"),
       ...rankFor(reposCount, [
         [80, "SS", "#e0af68", "Super Repo"],
         [50, "S", "#bf91f3", "Repo Master"],
@@ -362,19 +364,19 @@ async function main() {
       ]),
     },
     {
-      title: "Pull Requests",
-      value: `${prsCount} PRs`,
-      ...rankFor(prsCount, [
-        [50, "S", "#bf91f3", "PR Hero"],
-        [20, "A", "#70a5fd", "PR Puller"],
-        [10, "B", "#38bdae", "Collaborator"],
-        [5, "C", "#9aa5ce", "Contributor"],
-        [0, "D", "#6b7280", "Newbie"],
+      title: "Yearly Repos",
+      value: `${yearlyRepos} new`,
+      ...rankFor(yearlyRepos, [
+        [40, "S", "#bf91f3", "Prolific"],
+        [20, "A", "#70a5fd", "Creator"],
+        [10, "B", "#38bdae", "Builder"],
+        [5, "C", "#9aa5ce", "Maker"],
+        [0, "D", "#6b7280", "Starter"],
       ]),
     },
     {
       title: "MultiLang",
-      value: `${distinctLangs} langs`,
+      value: plural(distinctLangs, "lang"),
       ...rankFor(distinctLangs, [
         [10, "SS", "#e0af68", "Polyglot"],
         [8, "S", "#bf91f3", "Rainbow Dev"],
@@ -385,7 +387,7 @@ async function main() {
     },
     {
       title: "Experience",
-      value: `${years} years`,
+      value: plural(years, "year"),
       ...rankFor(years, [
         [5, "S", "#bf91f3", "Veteran"],
         [4, "A", "#70a5fd", "Seasoned"],
@@ -396,7 +398,7 @@ async function main() {
     },
     {
       title: "Followers",
-      value: `${followersCount} devs`,
+      value: plural(followersCount, "dev"),
       ...rankFor(followersCount, [
         [100, "S", "#bf91f3", "Influencer"],
         [50, "A", "#70a5fd", "Well Known"],
@@ -428,7 +430,7 @@ async function main() {
 
   console.log(
     `Generated ${pinned.length} project cards + trophies.svg ` +
-      `(repos=${reposCount}, contrib=${totalContrib}, commits=${totalCommits}, prs=${prsCount}, langs=${distinctLangs}, yrs=${years}, followers=${followersCount})`
+      `(repos=${reposCount}, contrib=${totalContrib}, commits=${totalCommits}, yearlyRepos=${yearlyRepos}, langs=${distinctLangs}, yrs=${years}, followers=${followersCount})`
   );
 }
 

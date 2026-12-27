@@ -2,7 +2,7 @@ name: Profile Summary Cards
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "15 */12 * * *"
   workflow_dispatch:
 
 jobs:
@@ -20,3 +20,14 @@ jobs:
           UTC_OFFSET: 7
           BRANCH_NAME: main
           THEME: tokyonight
+          AUTO_PUSH: false
+      - name: Commit & push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-summary-card-output/tokyonight
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update tokyonight summary cards"
+            git pull --rebase origin main
+            git push
+          fi
