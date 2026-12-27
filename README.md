@@ -61,17 +61,17 @@ const faiz = {
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180" src="https://raw.githubusercontent.com/Muhfaizr21/Muhfaizr21/output/profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details"/>
+  <img height="180" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details"/>
 </p>
 
 <p align="center">
-  <img height="180" src="https://raw.githubusercontent.com/Muhfaizr21/Muhfaizr21/output/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top languages by repo"/>
-  <img height="180" src="https://raw.githubusercontent.com/Muhfaizr21/Muhfaizr21/output/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages by commit"/>
+  <img height="180" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top languages by repo"/>
+  <img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages by commit"/>
 </p>
 
 <p align="center">
-  <img height="180" src="https://raw.githubusercontent.com/Muhfaizr21/Muhfaizr21/output/profile-summary-card-output/tokyonight/3-stats.svg" alt="Stats"/>
-  <img height="180" src="https://raw.githubusercontent.com/Muhfaizr21/Muhfaizr21/output/profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Commits by hour"/>
+  <img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Stats"/>
+  <img height="180" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Commits by hour"/>
 </p>
 
 ## 🏆 GitHub Trophies

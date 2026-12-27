@@ -18,4 +18,4 @@ jobs:
         with:
           USERNAME: ${{ github.repository_owner }}
           UTC_OFFSET: 7
-          BRANCH_NAME: output
+          BRANCH_NAME: main
