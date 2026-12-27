@@ -61,21 +61,21 @@ const faiz = {
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Muhfaizr21&theme=tokyonight" alt="Profile details"/>
+  <img height="180" src="https://raw.githubusercontent.com/Muhfaizr21/Muhfaizr21/output/profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details"/>
 </p>
 
 <p align="center">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Muhfaizr21&theme=tokyonight" alt="Top languages by repo"/>
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Muhfaizr21&theme=tokyonight" alt="Top languages by commit"/>
+  <img height="180" src="https://raw.githubusercontent.com/Muhfaizr21/Muhfaizr21/output/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top languages by repo"/>
+  <img height="180" src="https://raw.githubusercontent.com/Muhfaizr21/Muhfaizr21/output/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages by commit"/>
 </p>
 
 <p align="center">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Muhfaizr21&theme=tokyonight" alt="Stats"/>
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Muhfaizr21&theme=tokyonight&utcOffset=7" alt="Commits by hour"/>
+  <img height="180" src="https://raw.githubusercontent.com/Muhfaizr21/Muhfaizr21/output/profile-summary-card-output/tokyonight/3-stats.svg" alt="Stats"/>
+  <img height="180" src="https://raw.githubusercontent.com/Muhfaizr21/Muhfaizr21/output/profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Commits by hour"/>
 </p>
 
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Muhfaizr21&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" width="100%" alt="GitHub Trophies"/>
+  <img src="https://github-trophies.vercel.app/?username=Muhfaizr21&theme=tokyonight&column=7" width="100%" alt="GitHub Trophies"/>
 </p>
