@@ -1,11 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="882" height="140" viewBox="0 0 882 140" role="img" aria-label="GitHub Trophies">
+  <style>
+    @keyframes trophyPulse { 0%, 100% { opacity: 0.12; } 50% { opacity: 0.3; } }
+    .trophy-glow { animation: trophyPulse 3.2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .trophy-glow { animation: none; } }
+  </style>
   <g>
       <rect x="6.75" y="6.75" width="112.5" height="126.5" rx="10" fill="#1a1b27" stroke="#282c42" stroke-width="1.3"/>
-      <rect x="24" y="7" width="78" height="2.2" rx="1.1" fill="#e0af68" opacity="0.85"/>
+      <rect x="24" y="7" width="78" height="2.2" rx="1.1" fill="#e0af68" opacity="0.88"/>
       <text x="63" y="28" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#70a5fd">Repositories</text>
       <g transform="translate(39 37)">
     <!-- soft glow -->
-    <circle cx="24" cy="22" r="22" fill="#e0af68" opacity="0.12"/>
+    <circle class="trophy-glow" cx="24" cy="22" r="22" fill="#e0af68" opacity="0.14"/>
     <!-- laurel arcs -->
     <path d="M9 12 C4 20 5 30 12 37" fill="none" stroke="#e0af68" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
     <path d="M39 12 C44 20 43 30 36 37" fill="none" stroke="#e0af68" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
@@ -25,11 +30,11 @@
     </g>
   <g>
       <rect x="132.75" y="6.75" width="112.5" height="126.5" rx="10" fill="#1a1b27" stroke="#282c42" stroke-width="1.3"/>
-      <rect x="150" y="7" width="78" height="2.2" rx="1.1" fill="#e0af68" opacity="0.85"/>
+      <rect x="150" y="7" width="78" height="2.2" rx="1.1" fill="#e0af68" opacity="0.88"/>
       <text x="189" y="28" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#70a5fd">Contributions</text>
       <g transform="translate(165 37)">
     <!-- soft glow -->
-    <circle cx="24" cy="22" r="22" fill="#e0af68" opacity="0.12"/>
+    <circle class="trophy-glow" cx="24" cy="22" r="22" fill="#e0af68" opacity="0.14"/>
     <!-- laurel arcs -->
     <path d="M9 12 C4 20 5 30 12 37" fill="none" stroke="#e0af68" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
     <path d="M39 12 C44 20 43 30 36 37" fill="none" stroke="#e0af68" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
@@ -49,11 +54,11 @@
     </g>
   <g>
       <rect x="258.75" y="6.75" width="112.5" height="126.5" rx="10" fill="#1a1b27" stroke="#282c42" stroke-width="1.3"/>
-      <rect x="276" y="7" width="78" height="2.2" rx="1.1" fill="#e0af68" opacity="0.85"/>
+      <rect x="276" y="7" width="78" height="2.2" rx="1.1" fill="#e0af68" opacity="0.88"/>
       <text x="315" y="28" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#70a5fd">Commits</text>
       <g transform="translate(291 37)">
     <!-- soft glow -->
-    <circle cx="24" cy="22" r="22" fill="#e0af68" opacity="0.12"/>
+    <circle class="trophy-glow" cx="24" cy="22" r="22" fill="#e0af68" opacity="0.14"/>
     <!-- laurel arcs -->
     <path d="M9 12 C4 20 5 30 12 37" fill="none" stroke="#e0af68" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
     <path d="M39 12 C44 20 43 30 36 37" fill="none" stroke="#e0af68" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
@@ -73,11 +78,11 @@
     </g>
   <g>
       <rect x="384.75" y="6.75" width="112.5" height="126.5" rx="10" fill="#1a1b27" stroke="#282c42" stroke-width="1.3"/>
-      <rect x="402" y="7" width="78" height="2.2" rx="1.1" fill="#bf91f3" opacity="0.85"/>
+      <rect x="402" y="7" width="78" height="2.2" rx="1.1" fill="#bf91f3" opacity="0.88"/>
       <text x="441" y="28" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#70a5fd">Yearly Repos</text>
       <g transform="translate(417 37)">
     <!-- soft glow -->
-    <circle cx="24" cy="22" r="22" fill="#bf91f3" opacity="0.12"/>
+    <circle class="trophy-glow" cx="24" cy="22" r="22" fill="#bf91f3" opacity="0.14"/>
     <!-- laurel arcs -->
     <path d="M9 12 C4 20 5 30 12 37" fill="none" stroke="#bf91f3" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
     <path d="M39 12 C44 20 43 30 36 37" fill="none" stroke="#bf91f3" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
@@ -97,11 +102,11 @@
     </g>
   <g>
       <rect x="510.75" y="6.75" width="112.5" height="126.5" rx="10" fill="#1a1b27" stroke="#282c42" stroke-width="1.3"/>
-      <rect x="528" y="7" width="78" height="2.2" rx="1.1" fill="#e0af68" opacity="0.85"/>
+      <rect x="528" y="7" width="78" height="2.2" rx="1.1" fill="#e0af68" opacity="0.88"/>
       <text x="567" y="28" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#70a5fd">MultiLang</text>
       <g transform="translate(543 37)">
     <!-- soft glow -->
-    <circle cx="24" cy="22" r="22" fill="#e0af68" opacity="0.12"/>
+    <circle class="trophy-glow" cx="24" cy="22" r="22" fill="#e0af68" opacity="0.14"/>
     <!-- laurel arcs -->
     <path d="M9 12 C4 20 5 30 12 37" fill="none" stroke="#e0af68" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
     <path d="M39 12 C44 20 43 30 36 37" fill="none" stroke="#e0af68" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
@@ -121,11 +126,11 @@
     </g>
   <g>
       <rect x="636.75" y="6.75" width="112.5" height="126.5" rx="10" fill="#1a1b27" stroke="#282c42" stroke-width="1.3"/>
-      <rect x="654" y="7" width="78" height="2.2" rx="1.1" fill="#70a5fd" opacity="0.85"/>
+      <rect x="654" y="7" width="78" height="2.2" rx="1.1" fill="#70a5fd" opacity="0.88"/>
       <text x="693" y="28" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#70a5fd">Experience</text>
       <g transform="translate(669 37)">
     <!-- soft glow -->
-    <circle cx="24" cy="22" r="22" fill="#70a5fd" opacity="0.12"/>
+    <circle cx="24" cy="22" r="22" fill="#70a5fd" opacity="0.14"/>
     <!-- laurel arcs -->
     <path d="M9 12 C4 20 5 30 12 37" fill="none" stroke="#70a5fd" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
     <path d="M39 12 C44 20 43 30 36 37" fill="none" stroke="#70a5fd" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
@@ -145,11 +150,11 @@
     </g>
   <g>
       <rect x="762.75" y="6.75" width="112.5" height="126.5" rx="10" fill="#1a1b27" stroke="#282c42" stroke-width="1.3"/>
-      <rect x="780" y="7" width="78" height="2.2" rx="1.1" fill="#9aa5ce" opacity="0.85"/>
+      <rect x="780" y="7" width="78" height="2.2" rx="1.1" fill="#9aa5ce" opacity="0.88"/>
       <text x="819" y="28" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#70a5fd">Followers</text>
       <g transform="translate(795 37)">
     <!-- soft glow -->
-    <circle cx="24" cy="22" r="22" fill="#9aa5ce" opacity="0.12"/>
+    <circle cx="24" cy="22" r="22" fill="#9aa5ce" opacity="0.14"/>
     <!-- laurel arcs -->
     <path d="M9 12 C4 20 5 30 12 37" fill="none" stroke="#9aa5ce" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
     <path d="M39 12 C44 20 43 30 36 37" fill="none" stroke="#9aa5ce" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>

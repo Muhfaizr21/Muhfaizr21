@@ -9,7 +9,8 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const OUT = join(ROOT, "assets", "tech-icons.svg");
+const OUT_DARK = join(ROOT, "assets", "tech-icons.svg");
+const OUT_LIGHT = join(ROOT, "assets", "tech-icons-light.svg");
 
 // 30 verified technologies from Muhfaizr21's owned repositories -> exact 10 x 3 grid
 const ICONS = [
@@ -87,31 +88,48 @@ if (missing.length) {
   console.warn("Missing icon slugs:", missing.join(", "));
 }
 
-const tiles = results.map((item, i) => {
-  const col = i % COLS;
-  const row = Math.floor(i / COLS);
-  const x = PAD_X + col * (SIZE + GAP);
-  const y = PAD_Y + row * (SIZE + GAP);
-  const iconSize = 32;
-  const ix = x + (SIZE - iconSize) / 2;
-  const iy = y + (SIZE - iconSize) / 2;
-  const scale = (iconSize / 24).toFixed(4);
-  const body = item.path
-    ? `<g transform="translate(${ix} ${iy}) scale(${scale})" fill="${item.color}"><path d="${item.path}"/></g>`
-    : `<text x="${x + SIZE / 2}" y="${y + SIZE / 2 + 5}" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="13" font-weight="700" fill="${item.color}">${item.label.slice(0, 3)}</text>`;
+function renderIconWall(results, mode) {
+  const isLight = mode === "light";
+  const tiles = results.map((item, i) => {
+    const col = i % COLS;
+    const row = Math.floor(i / COLS);
+    const x = PAD_X + col * (SIZE + GAP);
+    const y = PAD_Y + row * (SIZE + GAP);
+    const iconSize = 32;
+    const ix = x + (SIZE - iconSize) / 2;
+    const iy = y + (SIZE - iconSize) / 2;
+    const scale = (iconSize / 24).toFixed(4);
 
-  return `<g>
+    const tileBg = isLight ? "#f6f8fa" : item.bg;
+    const tileBorder = isLight ? "#d0d7de" : item.border;
+    // Lift dark-on-light contrast for white/very light icons
+    const iconColor =
+      isLight && ["#f4f4f5", "#e6edf3", "#d8dee9"].includes(item.color.toLowerCase())
+        ? "#1f2328"
+        : isLight && item.color.toLowerCase() === "#f7df1e"
+          ? "#c79a00"
+          : isLight && item.color.toLowerCase() === "#61dafb"
+            ? "#0891b2"
+            : item.color;
+
+    const body = item.path
+      ? `<g transform="translate(${ix} ${iy}) scale(${scale})" fill="${iconColor}"><path d="${item.path}"/></g>`
+      : `<text x="${x + SIZE / 2}" y="${y + SIZE / 2 + 5}" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="13" font-weight="700" fill="${iconColor}">${item.label.slice(0, 3)}</text>`;
+
+    return `<g>
     <title>${item.label}</title>
-    <rect x="${x}" y="${y}" width="${SIZE}" height="${SIZE}" rx="13" fill="${item.bg}" stroke="${item.border}" stroke-width="1.2"/>
-    <rect x="${x + 1}" y="${y + 1}" width="${SIZE - 2}" height="${SIZE * 0.4}" rx="12" fill="#ffffff" opacity="0.045"/>
+    <rect x="${x}" y="${y}" width="${SIZE}" height="${SIZE}" rx="13" fill="${tileBg}" stroke="${tileBorder}" stroke-width="1.2"/>
+    ${isLight ? "" : `<rect x="${x + 1}" y="${y + 1}" width="${SIZE - 2}" height="${SIZE * 0.4}" rx="12" fill="#ffffff" opacity="0.045"/>`}
     ${body}
   </g>`;
-});
+  });
 
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${WIDTH}" height="${HEIGHT}" viewBox="0 0 ${WIDTH} ${HEIGHT}" role="img" aria-label="Tech Stack Icons">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${WIDTH}" height="${HEIGHT}" viewBox="0 0 ${WIDTH} ${HEIGHT}" role="img" aria-label="Tech Stack Icons">
   ${tiles.join("\n  ")}
 </svg>
 `;
+}
 
-await writeFile(OUT, svg, "utf8");
-console.log(`Wrote ${OUT} (${WIDTH}x${HEIGHT}, ${results.length - missing.length}/${results.length} icons resolved)`);
+await writeFile(OUT_DARK, renderIconWall(results, "dark"), "utf8");
+await writeFile(OUT_LIGHT, renderIconWall(results, "light"), "utf8");
+console.log(`Wrote ${OUT_DARK} & ${OUT_LIGHT} (${WIDTH}x${HEIGHT}, ${results.length - missing.length}/${results.length} icons resolved)`);

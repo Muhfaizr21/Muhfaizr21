@@ -1,4 +1,7 @@
-<img src="./assets/hero.svg" width="100%" alt="Muhammad Faiz Ramadhan — Full Stack &amp; AI Engineer"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero.svg">
+  <img src="./assets/hero-light.svg" width="100%" alt="Muhammad Faiz Ramadhan — Full Stack &amp; AI Engineer"/>
+</picture>
 
 ## 🎯 About Me
 
@@ -32,7 +35,10 @@ const faiz = {
 };
 ```
 
-<img src="./assets/quote.svg" width="100%" alt="First of all, I wanna say Alhamdulillah. God give me everything... — Khabib Nurmagomedov"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/quote.svg">
+  <img src="./assets/quote-light.svg" width="100%" alt="First of all, I wanna say Alhamdulillah. God give me everything... — Khabib Nurmagomedov"/>
+</picture>
 
 </td>
 <td width="48%" align="center" valign="middle">
@@ -56,7 +62,10 @@ const faiz = {
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="./assets/tech-icons.svg" width="100%" alt="Tech stack icons"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-icons.svg">
+    <img src="./assets/tech-icons-light.svg" width="100%" alt="Tech stack icons"/>
+  </picture>
 </p>
 
 <p align="center">
@@ -80,24 +89,36 @@ const faiz = {
 <tr>
 <td width="50%" align="center">
   <a href="https://github.com/Muhfaizr21/KawanGizi">
-    <img src="./assets/projects/KawanGizi.svg" width="100%" alt="KawanGizi"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/KawanGizi.svg">
+      <img src="./assets/projects/KawanGizi-light.svg" width="100%" alt="KawanGizi"/>
+    </picture>
   </a>
 </td>
 <td width="50%" align="center">
   <a href="https://github.com/Muhfaizr21/klikin">
-    <img src="./assets/projects/klikin.svg" width="100%" alt="klikin"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/klikin.svg">
+      <img src="./assets/projects/klikin-light.svg" width="100%" alt="klikin"/>
+    </picture>
   </a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
   <a href="https://github.com/Muhfaizr21/kamarin">
-    <img src="./assets/projects/kamarin.svg" width="100%" alt="kamarin"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/kamarin.svg">
+      <img src="./assets/projects/kamarin-light.svg" width="100%" alt="kamarin"/>
+    </picture>
   </a>
 </td>
 <td width="50%" align="center">
   <a href="https://github.com/Muhfaizr21/Klasifikasi-sentimen-ulasan-produk">
-    <img src="./assets/projects/Klasifikasi-sentimen-ulasan-produk.svg" width="100%" alt="Klasifikasi-sentimen-ulasan-produk"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/Klasifikasi-sentimen-ulasan-produk.svg">
+      <img src="./assets/projects/Klasifikasi-sentimen-ulasan-produk-light.svg" width="100%" alt="Klasifikasi-sentimen-ulasan-produk"/>
+    </picture>
   </a>
 </td>
 </tr>
@@ -131,7 +152,10 @@ const faiz = {
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="./assets/trophies.svg" width="100%" alt="GitHub Trophies"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/trophies.svg">
+    <img src="./assets/trophies-light.svg" width="100%" alt="GitHub Trophies"/>
+  </picture>
 </p>
 
 ## 🧭 Currently Learning
@@ -158,4 +182,7 @@ const faiz = {
   </picture>
 </p>
 
-<img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer.svg">
+  <img src="./assets/footer-light.svg" width="100%" alt="Thanks for stopping by"/>
+</picture>
