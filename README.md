@@ -1,115 +1,81 @@
-<div align="center">
+<img src="./assets/hero.svg" width="100%" alt="Muhammad Faiz Ramadhan — Full Stack Engineer"/>
 
-<table width="100%">
+## 🎯 About Me
+
+<table>
 <tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · muhfaizr21</sub></p>
-<h1>Muhammad Faiz Ramadhan</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Seorang Mahasiswa Aktif di Politeknik Negeri Indramayu</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in Cirebon </sub></p>
-<p><a href="https://github.com/muhfaizr21">GitHub</a> &nbsp;·&nbsp; <a href="https://curly-handbook-436240.framer.app/">Website</a></p>
+<td width="50%" valign="top">
+
+```js
+const faiz = {
+  role: "Computer Science Undergraduate",
+  location: "Indonesia 🇮🇩",
+
+  building: [
+    "AI & ML Systems",
+    "Full Stack Projects"
+  ],
+
+  learning: [
+    "Distributed Systems",
+    "Advanced MLOps",
+    "Rust",
+    "System Design"
+  ],
+
+  tech: {
+    frontend: ["React", "Next.js", "Tailwind"],
+    backend: ["Node.js", "Express"],
+    ai: ["TensorFlow", "Scikit-learn"],
+    database: ["MongoDB", "MySQL"]
+  }
+};
+```
+
+> *"I only like the perfection."*
+
 </td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/101088716?u=bac613e7462ef0411c896173f5dae3a7364cc3ac&amp;v=4" width="180" alt="Muhammad Faiz Ramadhan GitHub avatar" />
+<td width="50%" align="center" valign="middle">
+
+<img src="https://raw.githubusercontent.com/SP-XD/SP-XD/main/images/dev-working_rounded.gif" width="100%" alt="Developer workstation"/>
+
 </td>
 </tr>
 </table>
-</div>
 
-<h2>What teams can evaluate quickly</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · HTML · TypeScript</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>79 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>694 contributions · 147 active days</p></td>
-</tr>
-</table>
-
-<p><sub>Seorang Mahasiswa Aktif di Politeknik Negeri Indramayu</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>79</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>694</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>8</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+## 📬 Connect With Me
 
 <p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=muhfaizr21"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=muhfaizr21&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F101088716%3Fu%3Dbac613e7462ef0411c896173f5dae3a7364cc3ac%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=muhfaizr21&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F101088716%3Fu%3Dbac613e7462ef0411c896173f5dae3a7364cc3ac%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Muhammad Faiz Ramadhan GitHub proof metrics" />
-</picture></a>
+  <a href="https://www.linkedin.com/in/muhammad-faiz-ramadhan-215a3625b/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/Muhfaizr21"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://faizramadhan.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:faizramadhan021104@gmail.com"><img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 </p>
 
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=muhfaizr21&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F101088716%3Fu%3Dbac613e7462ef0411c896173f5dae3a7364cc3ac%26v%3D4&repos=muhfaizr21%2FGIS-Bencana%2Cmuhfaizr21%2FKawanGizi%2Cmuhfaizr21%2FSiapTerbang%2Cmuhfaizr21%2Ftumbuhin&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=muhfaizr21&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F101088716%3Fu%3Dbac613e7462ef0411c896173f5dae3a7364cc3ac%26v%3D4&repos=muhfaizr21%2FGIS-Bencana%2Cmuhfaizr21%2FKawanGizi%2Cmuhfaizr21%2FSiapTerbang%2Cmuhfaizr21%2Ftumbuhin&v=recruiter-projects-1&mode=dark" width="100%" alt="Muhammad Faiz Ramadhan selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/Muhfaizr21/GIS-Bencana">GIS-Bencana</a></h3>
-<p>A selected public project.</p>
-<p><sub>Blade · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/Muhfaizr21/GIS-Bencana">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/Muhfaizr21/KawanGizi">KawanGizi</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Muhfaizr21/SiapTerbang">SiapTerbang</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Muhfaizr21/tumbuhin">tumbuhin</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
+## 🛠️ Tech Stack
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=muhfaizr21&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F101088716%3Fu%3Dbac613e7462ef0411c896173f5dae3a7364cc3ac%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=muhfaizr21&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F101088716%3Fu%3Dbac613e7462ef0411c896173f5dae3a7364cc3ac%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Muhammad Faiz Ramadhan technology stack" />
-</picture>
+  <img src="./assets/3d/tech.svg" width="100%" alt="Tech stack"/>
 </p>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>57% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>14% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>7% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>6% of public code</sub></td>
-<td width="20%" align="center"><strong>Go</strong><br /><sub>4% of public code</sub></td>
-</tr>
-</table>
-
-<h2>Consistency signal</h2>
+## 📊 GitHub Analytics
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=muhfaizr21&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F101088716%3Fu%3Dbac613e7462ef0411c896173f5dae3a7364cc3ac%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=muhfaizr21&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F101088716%3Fu%3Dbac613e7462ef0411c896173f5dae3a7364cc3ac%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Muhammad Faiz Ramadhan contribution activity" />
-</picture>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Muhfaizr21&theme=tokyonight" alt="Profile details"/>
 </p>
 
-<hr />
+<p align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Muhfaizr21&theme=tokyonight" alt="Top languages by repo"/>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Muhfaizr21&theme=tokyonight" alt="Top languages by commit"/>
+</p>
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/muhfaizr21">GitHub</a><br /><a href="https://curly-handbook-436240.framer.app/">Website</a></td>
-</tr>
-</table>
+<p align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Muhfaizr21&theme=tokyonight" alt="Stats"/>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Muhfaizr21&theme=tokyonight&utcOffset=7" alt="Commits by hour"/>
+</p>
 
-<p align="center"><sub>Muhammad Faiz Ramadhan · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=muhfaizr21">GitSkins</a></sub></p>
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Muhfaizr21&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" width="100%" alt="GitHub Trophies"/>
+</p>
