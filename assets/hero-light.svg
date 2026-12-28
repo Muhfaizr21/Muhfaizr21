@@ -85,7 +85,7 @@
     <g>
       <rect x="1160" y="314" width="290" height="52" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
       <circle class="status-dot" cx="1186" cy="340" r="5" fill="#0f766e"/>
-      <text x="1204" y="345" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="13" fill="#1f2328" font-weight="600">80 Public Repos · Polindra</text>
+      <text x="1204" y="345" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="13" fill="#1f2328" font-weight="600">82 Public Repos · Polindra</text>
     </g>
 
     <!-- isometric cube -->
